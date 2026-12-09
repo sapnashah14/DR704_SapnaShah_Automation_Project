@@ -1,0 +1,14 @@
+<suite name="Smoke Suite">
+
+	<listeners>
+		<listener class-name="org.utility.qa.MyTestListener" />
+	</listeners>
+	<test thread-count="5" name="Smoke Test">
+		<classes>
+			<class name="org.tests.qa.ProductTest" />
+			<class name="org.runner.qa.B01TestRunner" />
+		</classes>
+	</test> <!--
+	Smoke Test -->
+</suite> <!--
+Smoke Suite -->

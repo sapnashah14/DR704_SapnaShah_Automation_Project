@@ -1,0 +1,27 @@
+<suite name="Regression Suite">
+
+	<listeners>
+		<listener class-name="org.utility.qa.MyTestListener" />
+	</listeners>
+
+	<test name="Regression Test">
+
+		<classes>
+
+			<!-- TestNG Tests -->
+			<class name="org.tests.qa.ProductSearchTest" />
+			<class name="org.tests.qa.ProductTest" />
+			<class name="org.tests.qa.ContactUsTest" />
+			<class name="org.tests.qa.T004AddToCartTest" />
+
+			<!-- Cucumber Tests -->
+			<class name="org.runner.qa.B01TestRunner" />
+			<class name="org.runner.qa.B02TestRunner" />
+			<class name="org.runner.qa.B03TestRunner" />
+			<class name="org.runner.qa.B04TestRunner" />
+
+		</classes>
+
+	</test>
+
+</suite>
